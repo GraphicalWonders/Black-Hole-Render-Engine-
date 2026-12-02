@@ -27,9 +27,10 @@ The controls are fairly easy to understand and are displayed in a seperate windo
 
 in case the vcpkg.json file doesn't do its job I'll include links to the dependencies here: 
 
-[glm](https://github.com/g-truc/glm)
+[glm](https://github.com/g-truc/glm),
 [SDL3](https://github.com/libsdl-org/SDL/releases)
 
 Note: This program is fairly computationally demanding so I'm not sure it'll run on all systems, more testing needs to be done and please do report back with your performance if you want.
 
 
+https://github.com/user-attachments/assets/225896e0-ea92-4544-9294-0ff17e67f7e1
