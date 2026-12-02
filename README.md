@@ -34,5 +34,6 @@ If you don't want to build this program on your own I've also included a build r
 
 Note: This program is fairly computationally demanding so I'm not sure it'll run on all systems, more testing needs to be done and please do report back with your performance if you want.
 
+my contact information is neo05.lindquist@gmail.com if anyone wants to be sure to reach me. Normal pull requests also work just fine but I might be slower to respond.
 
 https://github.com/user-attachments/assets/225896e0-ea92-4544-9294-0ff17e67f7e1
