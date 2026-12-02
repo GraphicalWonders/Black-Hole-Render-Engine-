@@ -30,6 +30,8 @@ in case the vcpkg.json file doesn't do its job I'll include links to the depende
 [glm](https://github.com/g-truc/glm),
 [SDL3](https://github.com/libsdl-org/SDL/releases)
 
+If you don't want to build this program on your own I've also included a build release that's just ready to run as soon as you download it. If it won't run however I highly recommend turning off Windows 11 smart app control.
+
 Note: This program is fairly computationally demanding so I'm not sure it'll run on all systems, more testing needs to be done and please do report back with your performance if you want.
 
 
