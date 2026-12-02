@@ -1,0 +1,10 @@
+{
+  "name": "blackhole",
+  "version": "0.1.0",
+  "dependencies": [
+    "sdl3",
+    "glm",
+    "directx-headers"
+  ],
+  "builtin-baseline": "20ceb8adbf0504d4b0d5e4058a32f9d4fc896391"
+}
